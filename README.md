@@ -11,7 +11,7 @@ The article covers:
 - Types of Window Functions
 - Practical SQL examples
 
-📖 **Read the full article here:**  
+**Read the full article here:**  
 [Understanding SQL Joins and Window Functions](https://dev.to/sirsona/understanding-joins-and-window-functions-1a1m)
 
 ## Topics Covered
